@@ -1,0 +1,61 @@
+@font-face {
+  font-family: "Outfit Bold";
+  src: url(./fonts/Outfit-Bold.ttf);
+}
+@font-face {
+  font-family: "Outfit Regular";
+  src: url(./fonts/Outfit-Regular.ttf);
+}
+
+/* global */
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background: hsl(212, 45%, 89%);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* container */
+
+.container {
+  background: hsl(0, 0%, 100%);
+  border-radius: 20px;
+  padding: 20px;
+  width: 250px;
+  text-align: center;
+}
+
+/* qrcode */
+
+img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* presentation */
+.presentation {
+  margin: 20px 0;
+}
+
+h3,
+p {
+  margin: 0;
+}
+
+h3 {
+  font-family: "Outfit Bold";
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: hsl(218, 44%, 22%);
+}
+
+p {
+  font-size: 15px;
+  font-family: "Outfit regular";
+  color: hsl(216, 15%, 48%);
+}
